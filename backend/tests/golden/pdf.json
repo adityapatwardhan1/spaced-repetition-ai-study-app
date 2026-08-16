@@ -1,0 +1,26 @@
+{
+  "blocks": [
+    {
+      "level": 2,
+      "page": 1,
+      "text": "CHAPTER 1 OPTIMIZATION"
+    },
+    {
+      "level": 0,
+      "page": 1,
+      "text": "Gradient descent minimizes a loss function by taking steps proportional to the negative gradient."
+    },
+    {
+      "level": 2,
+      "page": 2,
+      "text": "1.1 Learning Rate"
+    },
+    {
+      "level": 0,
+      "page": 2,
+      "text": "The learning rate sets the step size. Too large and the iteration diverges, too small and it crawls."
+    }
+  ],
+  "page_count": 2,
+  "warnings": []
+}

@@ -1,0 +1,23 @@
+---
+description: Follow-up features status (RAG, bank modes, OCR)
+alwaysApply: true
+---
+
+# Follow-up features
+
+## 1. RAG for free / weaker models — done
+
+Compact grounding: `retrieval_top_k=4`, `grounding_max_chars=3500`, per-chunk caps, `pack_grounding` drops weak non-evidence hits, judge uses the same formatter.
+
+## 2. Flashcard reuse + quiz bank modes — done
+
+- Flashcards: `bank_mode=bank` by default; `regenerate=true` / `bank_mode=fresh` to generate and append.
+- Quiz: `bank` | `mixed` | `fresh` on session create; new items append to the study-set bank.
+- UI: start-session dialog exposes these controls.
+
+## 3. OCR for handwritten notes — done
+
+- Image uploads: `.png` / `.jpg` / `.jpeg` / `.webp`
+- Scanned PDFs run OCR when native text is sparse
+- Engines: `OCR_ENGINE=auto|tesseract|vision` (vision via OpenRouter multimodal)
+- Low confidence surfaces a warning on the source

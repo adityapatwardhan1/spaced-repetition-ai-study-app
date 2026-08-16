@@ -1,0 +1,14 @@
+Study Notes
+===========
+
+Entropy measures the uncertainty of a distribution.
+
+Cross Entropy
+-------------
+
+Cross entropy compares a predicted distribution against the true one. It is
+the usual loss for classification because it punishes confident mistakes
+hardest.
+
+Hyphen-
+ation across a line break should be repaired by the parser.

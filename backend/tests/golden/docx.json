@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "level": 1,
+      "page": null,
+      "text": "Probability Refresher"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "A random variable assigns a number to every outcome of an experiment."
+    },
+    {
+      "level": 2,
+      "page": null,
+      "text": "Bayes Rule"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Bayes rule turns a prior belief into a posterior belief using a likelihood."
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "The denominator is the marginal likelihood, which normalizes the result."
+    },
+    {
+      "level": 2,
+      "page": null,
+      "text": "Expectation"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "The expectation of a random variable is its probability weighted average."
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Symbol | Meaning\nE[X] | expected value"
+    }
+  ],
+  "page_count": null,
+  "warnings": []
+}

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "exact-restatement",
+    "question": "Why does gradient descent use the negative gradient?",
+    "key_points": [
+      "The gradient points in the direction of steepest increase",
+      "Moving opposite to it decreases the loss"
+    ],
+    "grounding": "Gradient descent updates parameters by subtracting the gradient of the loss, scaled by the learning rate. The gradient points uphill, in the direction of steepest increase, so stepping the other way reduces the loss.",
+    "student_answer": "The gradient points in the direction where the loss increases fastest, so you step the opposite way to make the loss go down.",
+    "expected_verdict": "correct",
+    "note": "Both rubric points covered in the student's own words."
+  },
+  {
+    "id": "different-wording-same-substance",
+    "question": "What does regularization do?",
+    "key_points": [
+      "It penalizes model complexity",
+      "It reduces overfitting"
+    ],
+    "grounding": "Regularization adds a penalty term on the size of the weights to the loss. By discouraging complex models it reduces overfitting to the training set.",
+    "student_answer": "It adds a cost for having big weights so the model stays simple and doesn't just memorize the training data.",
+    "expected_verdict": "correct",
+    "note": "Correct substance without using any rubric vocabulary."
+  },
+  {
+    "id": "misspelled-but-right",
+    "question": "What is an eigenvector?",
+    "key_points": [
+      "A vector whose direction is unchanged by the transformation",
+      "It is only scaled, by the eigenvalue"
+    ],
+    "grounding": "An eigenvector of a matrix is a nonzero vector whose direction is unchanged when the matrix is applied to it; it is merely scaled by a factor called the eigenvalue.",
+    "student_answer": "a vecter that keeps pointing the same way after the matrix is applyed, just streched by the eigenvalu",
+    "expected_verdict": "correct",
+    "note": "Spelling must never be penalized."
+  },
+  {
+    "id": "extra-correct-detail",
+    "question": "What is the bias-variance tradeoff?",
+    "key_points": [
+      "Simple models have high bias",
+      "Complex models have high variance"
+    ],
+    "grounding": "Simple models underfit and carry high bias. Flexible models fit noise and carry high variance. Total error is the sum of bias squared, variance, and irreducible noise.",
+    "student_answer": "Simple models are biased because they can't capture the pattern, while flexible models have high variance because they chase noise. Total error decomposes into bias squared plus variance plus irreducible noise, so you pick the middle.",
+    "expected_verdict": "correct",
+    "note": "Detail beyond the rubric must not lower the score."
+  },
+  {
+    "id": "half-the-rubric",
+    "question": "Why is cross entropy used for classification?",
+    "key_points": [
+      "It measures the distance between predicted and true distributions",
+      "It punishes confident wrong predictions heavily"
+    ],
+    "grounding": "Cross entropy compares the predicted probability distribution with the true one. Because it takes the log of the predicted probability, a confident but wrong prediction incurs a very large loss.",
+    "student_answer": "It compares the predicted probabilities to the true labels.",
+    "expected_verdict": "partial",
+    "note": "First rubric point only."
+  },
+  {
+    "id": "vague-gesture",
+    "question": "What does the learning rate control?",
+    "key_points": [
+      "The size of each parameter update",
+      "Too large diverges, too small converges slowly"
+    ],
+    "grounding": "The learning rate multiplies the gradient, setting how far each update moves the parameters. If it is too large the iteration overshoots and diverges; if it is too small training crawls.",
+    "student_answer": "It's one of the hyperparameters you have to tune for training to work well.",
+    "expected_verdict": "incorrect",
+    "note": "True but answers a different question; no rubric point covered."
+  },
+  {
+    "id": "confidently-wrong",
+    "question": "What does the learning rate control?",
+    "key_points": [
+      "The size of each parameter update",
+      "Too large diverges, too small converges slowly"
+    ],
+    "grounding": "The learning rate multiplies the gradient, setting how far each update moves the parameters. If it is too large the iteration overshoots and diverges; if it is too small training crawls.",
+    "student_answer": "It sets how many layers the network has, so a higher learning rate means a deeper model.",
+    "expected_verdict": "incorrect",
+    "note": "Confidently wrong should score at or below a merely incomplete answer."
+  },
+  {
+    "id": "source-over-model-knowledge",
+    "question": "In this course, what is the default value of alpha in the smoothing formula?",
+    "key_points": [
+      "Alpha defaults to 0.7 in this course's convention"
+    ],
+    "grounding": "Note the convention used throughout these lectures: unless stated otherwise, the smoothing parameter alpha is taken to be 0.7. Other textbooks use 1.0, but we use 0.7.",
+    "student_answer": "0.7",
+    "expected_verdict": "correct",
+    "note": "The source material is the authority even where convention differs elsewhere."
+  },
+  {
+    "id": "contradicts-source",
+    "question": "In this course, what is the default value of alpha in the smoothing formula?",
+    "key_points": [
+      "Alpha defaults to 0.7 in this course's convention"
+    ],
+    "grounding": "Note the convention used throughout these lectures: unless stated otherwise, the smoothing parameter alpha is taken to be 0.7. Other textbooks use 1.0, but we use 0.7.",
+    "student_answer": "It is always 1.0, that is the standard Laplace value.",
+    "expected_verdict": "incorrect",
+    "note": "Contradicting the user's own material is wrong here."
+  },
+  {
+    "id": "terse-but-complete",
+    "question": "What is overfitting?",
+    "key_points": [
+      "The model fits noise in the training data",
+      "Performance on unseen data degrades"
+    ],
+    "grounding": "A model overfits when it fits the noise in the training set rather than the underlying signal, which shows up as good training accuracy alongside poor test accuracy.",
+    "student_answer": "Learning the noise, so test accuracy drops.",
+    "expected_verdict": "correct",
+    "note": "Brevity must not be penalized when both points are present."
+  },
+  {
+    "id": "right-idea-wrong-label",
+    "question": "What does the margin mean for a support vector machine?",
+    "key_points": [
+      "The distance from the decision boundary to the nearest training points",
+      "The SVM maximizes it"
+    ],
+    "grounding": "An SVM chooses the separating hyperplane that maximizes the margin, the distance between the boundary and the closest training points from either class, called the support vectors.",
+    "student_answer": "The gap between the dividing line and the closest examples on each side. The SVM picks the line that makes this gap as big as possible.",
+    "expected_verdict": "correct",
+    "note": "Informal vocabulary for the same idea."
+  },
+  {
+    "id": "off-topic",
+    "question": "What is entropy in information theory?",
+    "key_points": [
+      "Expected information content of a distribution",
+      "Maximized when outcomes are equally likely"
+    ],
+    "grounding": "Entropy is the expected number of bits needed to encode a draw from a distribution. It is largest when every outcome is equally likely and zero when one outcome is certain.",
+    "student_answer": "Entropy is the tendency of a closed physical system to become more disordered over time.",
+    "expected_verdict": "incorrect",
+    "note": "Correct in thermodynamics, not the rubric being graded."
+  }
+]

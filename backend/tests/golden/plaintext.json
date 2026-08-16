@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {
+      "level": 1,
+      "page": null,
+      "text": "Study Notes"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Entropy measures the uncertainty of a distribution."
+    },
+    {
+      "level": 2,
+      "page": null,
+      "text": "Cross Entropy"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Cross entropy compares a predicted distribution against the true one. It is\nthe usual loss for classification because it punishes confident mistakes\nhardest."
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Hyphenation across a line break should be repaired by the parser."
+    }
+  ],
+  "page_count": null,
+  "warnings": []
+}

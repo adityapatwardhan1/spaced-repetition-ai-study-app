@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "level": 1,
+      "page": null,
+      "text": "Machine Learning Basics"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Supervised learning maps inputs to labels using labelled examples."
+    },
+    {
+      "level": 2,
+      "page": null,
+      "text": "Gradient Descent"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Gradient descent minimizes a loss function by repeatedly stepping in the\ndirection of the negative gradient. The learning rate controls how large\neach step is."
+    },
+    {
+      "level": 3,
+      "page": null,
+      "text": "Overfitting"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "A model overfits when it memorizes noise instead of the underlying signal.\nRegularization penalizes model complexity to reduce overfitting."
+    },
+    {
+      "level": 2,
+      "page": null,
+      "text": "Support Vector Machines"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "An SVM finds the hyperplane with the largest margin between two classes."
+    }
+  ],
+  "page_count": null,
+  "warnings": []
+}

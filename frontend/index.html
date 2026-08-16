@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study</title>
+    <script>
+      // Applied before first paint so switching themes never flashes the wrong palette.
+      (function () {
+        try {
+          var stored = localStorage.getItem('study.theme')
+          if (!stored) {
+            var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+            stored = prefersDark ? 'tokyo-night' : 'github-light'
+          }
+          document.documentElement.setAttribute('data-theme', stored)
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

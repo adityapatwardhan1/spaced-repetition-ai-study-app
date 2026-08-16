@@ -1,0 +1,27 @@
+---
+description: Test-driven development is mandatory for this project
+alwaysApply: true
+---
+
+# Test-driven development
+
+Write tests **before** implementation. Do not write a full feature and then add tests at the end.
+
+## Workflow
+
+1. Write a failing test that specifies the desired behavior.
+2. Implement the minimum code to make it pass.
+3. Refactor while keeping tests green.
+4. Repeat.
+
+## Why
+
+Writing tests after the fact forces rework: the design is already baked in, so failures mean going back to change production code and the tests. Spec-first catches API shape, edge cases, and regressions while the design is still cheap to change.
+
+## Practical rules
+
+- For a bug: reproduce with a failing test first, then fix.
+- For a feature: cover the public contract (API, pure function, UI smoke) before wiring internals.
+- Prefer focused unit/golden tests over broad end-to-end for core logic (parsers, FSRS, grading, generation).
+- Mock LLM/network boundaries; keep deterministic paths (matching, chunking, scheduling) unmocked.
+- Do not mark work done until the new tests pass and existing suites stay green.

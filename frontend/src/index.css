@@ -1,0 +1,184 @@
+@import 'tailwindcss';
+@import './themes/themes.generated.css';
+
+/* Expose the theme tokens to Tailwind so utilities like bg-surface and text-muted
+   resolve to whichever theme is active, with no per-theme classes anywhere. */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--bg-elevated);
+  --color-inset: var(--bg-inset);
+  --color-fg: var(--fg);
+  --color-muted: var(--fg-muted);
+  --color-subtle: var(--fg-subtle);
+  --color-edge: var(--border);
+  --color-edge-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-accent-muted: var(--accent-muted);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-info: var(--info);
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono:
+    ui-monospace, 'JetBrains Mono', 'Fira Code', 'SF Mono', Menlo, Consolas, monospace;
+}
+
+/* Fallback only when no theme attribute is set. Must not beat [data-theme=...]
+   rules — :root and [data-theme] share the same specificity, so a later :root
+   block would pin every page to Tokyo Night forever. */
+:root:not([data-theme]) {
+  --bg: #1a1b26;
+  --bg-elevated: #24283b;
+  --bg-inset: #16161e;
+  --fg: #c0caf5;
+  --fg-muted: #a9b1d6;
+  --fg-subtle: #9aa5ce;
+  --border: #2f334d;
+  --border-strong: #414868;
+  --accent: #7aa2f7;
+  --accent-fg: #16161e;
+  --accent-muted: #3d59a1;
+  --success: #9ece6a;
+  --warning: #ffb86c;
+  --danger: #f7768e;
+  --info: #7dcfff;
+  --code-keyword: #bb9af7;
+  --code-string: #9ece6a;
+  --code-number: #ff9e64;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    transition:
+      background-color 150ms ease,
+      color 150ms ease;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: var(--fg);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background: var(--accent-muted);
+    color: var(--fg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  code,
+  pre {
+    font-family: var(--font-mono);
+  }
+
+  input,
+  textarea,
+  select {
+    background: var(--bg-inset);
+    color: var(--fg);
+    border: 1px solid var(--border);
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--fg-subtle);
+  }
+
+  /* Scrollbars follow the theme instead of staying stubbornly grey. */
+  * {
+    scrollbar-color: var(--border-strong) transparent;
+    scrollbar-width: thin;
+  }
+}
+
+@layer components {
+  .card {
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 1px solid var(--border);
+    color: var(--fg);
+    background: var(--bg-elevated);
+    cursor: pointer;
+    transition:
+      filter 120ms ease,
+      border-color 120ms ease;
+  }
+
+  .btn:hover:not(:disabled) {
+    border-color: var(--border-strong);
+    filter: brightness(1.12);
+  }
+
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-fg);
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+
+  .btn-danger {
+    color: var(--danger);
+    border-color: var(--danger);
+    background: transparent;
+  }
+
+  .input {
+    width: 100%;
+    border-radius: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.875rem;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    padding: 0.1rem 0.5rem;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--fg-muted);
+  }
+}

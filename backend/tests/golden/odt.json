@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {
+      "level": 1,
+      "page": null,
+      "text": "Linear Algebra Notes"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "A matrix is a rectangular array of numbers representing a linear map."
+    },
+    {
+      "level": 2,
+      "page": null,
+      "text": "Eigenvectors"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "An eigenvector keeps its direction under a linear map and is only rescaled."
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "The scaling factor is the corresponding eigenvalue."
+    }
+  ],
+  "page_count": null,
+  "warnings": []
+}

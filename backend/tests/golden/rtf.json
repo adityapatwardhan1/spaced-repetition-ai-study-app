@@ -1,0 +1,21 @@
+{
+  "blocks": [
+    {
+      "level": 0,
+      "page": null,
+      "text": "Bayes Rule"
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "Bayes rule updates a prior belief with new evidence to produce a posterior belief."
+    },
+    {
+      "level": 0,
+      "page": null,
+      "text": "The likelihood term is what carries the evidence."
+    }
+  ],
+  "page_count": null,
+  "warnings": []
+}

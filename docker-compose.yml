@@ -1,0 +1,80 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: study_db
+    environment:
+      POSTGRES_USER: study
+      POSTGRES_PASSWORD: study
+      POSTGRES_DB: study
+    ports:
+      - "5433:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U study -d study"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    command:
+      - postgres
+      # HNSW graph construction wants to stay in memory; the 64MB default forces
+      # a disk-based fallback that is an order of magnitude slower.
+      - -c
+      - maintenance_work_mem=512MB
+
+  api:
+    build:
+      context: ./backend
+    container_name: study_api
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://study:study@db:5432/study
+      STORAGE_DIR: /data/storage
+    env_file:
+      - .env
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+      - storage_data:/data/storage
+    command: >
+      sh -c "alembic upgrade head &&
+             uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"
+
+  worker:
+    build:
+      context: ./backend
+    container_name: study_worker
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://study:study@db:5432/study
+      STORAGE_DIR: /data/storage
+    env_file:
+      - .env
+    volumes:
+      - ./backend:/app
+      - storage_data:/data/storage
+    command: python -m app.jobs.worker
+
+  web:
+    build:
+      context: ./frontend
+    container_name: study_web
+    depends_on:
+      - api
+    environment:
+      VITE_API_BASE: http://localhost:8000
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    command: npm run dev -- --host 0.0.0.0
+
+volumes:
+  db_data:
+  storage_data:

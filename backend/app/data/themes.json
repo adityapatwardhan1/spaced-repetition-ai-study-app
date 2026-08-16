@@ -1,0 +1,482 @@
+[
+  {
+    "id": "tokyo-night",
+    "label": "Tokyo Night",
+    "appearance": "dark",
+    "moods": [
+      "calm",
+      "focus"
+    ],
+    "blurb": "Deep navy with soft blue-violet text. Easy on late nights.",
+    "tokens": {
+      "bg": "#1a1b26",
+      "bg-elevated": "#24283b",
+      "bg-inset": "#16161e",
+      "fg": "#c0caf5",
+      "fg-muted": "#a9b1d6",
+      "fg-subtle": "#9aa5ce",
+      "border": "#2f334d",
+      "border-strong": "#414868",
+      "accent": "#7aa2f7",
+      "accent-fg": "#16161e",
+      "accent-muted": "#3d59a1",
+      "success": "#9ece6a",
+      "warning": "#ffb86c",
+      "danger": "#f7768e",
+      "info": "#7dcfff",
+      "code-keyword": "#bb9af7",
+      "code-string": "#9ece6a",
+      "code-number": "#ff9e64"
+    }
+  },
+  {
+    "id": "one-dark-pro",
+    "label": "One Dark Pro",
+    "appearance": "dark",
+    "moods": [
+      "calm",
+      "focus"
+    ],
+    "blurb": "The familiar Atom grey-blue. Neutral and unobtrusive.",
+    "tokens": {
+      "bg": "#282c34",
+      "bg-elevated": "#31353f",
+      "bg-inset": "#21252b",
+      "fg": "#d7dae0",
+      "fg-muted": "#b6bdc9",
+      "fg-subtle": "#9ba3b0",
+      "border": "#3e4451",
+      "border-strong": "#4b5263",
+      "accent": "#61afef",
+      "accent-fg": "#21252b",
+      "accent-muted": "#3b6ea8",
+      "success": "#98c379",
+      "warning": "#ffcb6b",
+      "danger": "#e06c75",
+      "info": "#56b6c2",
+      "code-keyword": "#c678dd",
+      "code-string": "#98c379",
+      "code-number": "#ff9e64"
+    }
+  },
+  {
+    "id": "dracula",
+    "label": "Dracula",
+    "appearance": "dark",
+    "moods": [
+      "vivid",
+      "focus"
+    ],
+    "blurb": "Purple-forward and high energy, with bright candy accents.",
+    "tokens": {
+      "bg": "#282a36",
+      "bg-elevated": "#343746",
+      "bg-inset": "#21222c",
+      "fg": "#f8f8f2",
+      "fg-muted": "#d6d8de",
+      "fg-subtle": "#b9bcc8",
+      "border": "#44475a",
+      "border-strong": "#6272a4",
+      "accent": "#bd93f9",
+      "accent-fg": "#21222c",
+      "accent-muted": "#6272a4",
+      "success": "#50fa7b",
+      "warning": "#ffb86c",
+      "danger": "#ff5555",
+      "info": "#8be9fd",
+      "code-keyword": "#ff79c6",
+      "code-string": "#f1fa8c",
+      "code-number": "#bd93f9"
+    }
+  },
+  {
+    "id": "nord",
+    "label": "Nord",
+    "appearance": "dark",
+    "moods": [
+      "calm",
+      "soft"
+    ],
+    "blurb": "Arctic slate and frost blue. The quietest of the dark set.",
+    "tokens": {
+      "bg": "#2e3440",
+      "bg-elevated": "#3b4252",
+      "bg-inset": "#272c36",
+      "fg": "#eceff4",
+      "fg-muted": "#d8dee9",
+      "fg-subtle": "#bcc4d2",
+      "border": "#434c5e",
+      "border-strong": "#4c566a",
+      "accent": "#88c0d0",
+      "accent-fg": "#2e3440",
+      "accent-muted": "#5e81ac",
+      "success": "#a3be8c",
+      "warning": "#ebcb8b",
+      "danger": "#d0808a",
+      "info": "#81a1c1",
+      "code-keyword": "#81a1c1",
+      "code-string": "#a3be8c",
+      "code-number": "#b48ead"
+    }
+  },
+  {
+    "id": "catppuccin-mocha",
+    "label": "Catppuccin Mocha",
+    "appearance": "dark",
+    "moods": [
+      "soft",
+      "calm"
+    ],
+    "blurb": "Pastel on charcoal. Gentle contrast, nothing shouts.",
+    "tokens": {
+      "bg": "#1e1e2e",
+      "bg-elevated": "#313244",
+      "bg-inset": "#181825",
+      "fg": "#cdd6f4",
+      "fg-muted": "#bac2de",
+      "fg-subtle": "#a6adc8",
+      "border": "#45475a",
+      "border-strong": "#585b70",
+      "accent": "#89b4fa",
+      "accent-fg": "#181825",
+      "accent-muted": "#74c7ec",
+      "success": "#a6e3a1",
+      "warning": "#f9e2af",
+      "danger": "#f38ba8",
+      "info": "#89dceb",
+      "code-keyword": "#cba6f7",
+      "code-string": "#a6e3a1",
+      "code-number": "#fab387"
+    }
+  },
+  {
+    "id": "github-dark",
+    "label": "GitHub Dark",
+    "appearance": "dark",
+    "moods": [
+      "high-contrast",
+      "focus"
+    ],
+    "blurb": "Near-black with crisp white text. Maximum legibility.",
+    "tokens": {
+      "bg": "#0d1117",
+      "bg-elevated": "#161b22",
+      "bg-inset": "#010409",
+      "fg": "#e6edf3",
+      "fg-muted": "#c9d1d9",
+      "fg-subtle": "#a5aeb8",
+      "border": "#30363d",
+      "border-strong": "#484f58",
+      "accent": "#58a6ff",
+      "accent-fg": "#0d1117",
+      "accent-muted": "#1f6feb",
+      "success": "#3fb950",
+      "warning": "#e3b341",
+      "danger": "#f85149",
+      "info": "#79c0ff",
+      "code-keyword": "#ff7b72",
+      "code-string": "#a5d6ff",
+      "code-number": "#79c0ff"
+    }
+  },
+  {
+    "id": "night-owl",
+    "label": "Night Owl",
+    "appearance": "dark",
+    "moods": [
+      "calm",
+      "vivid"
+    ],
+    "blurb": "Midnight blue with teal and coral. Built for the small hours.",
+    "tokens": {
+      "bg": "#011627",
+      "bg-elevated": "#0b2942",
+      "bg-inset": "#010e1a",
+      "fg": "#d6deeb",
+      "fg-muted": "#c3cddb",
+      "fg-subtle": "#a7b6c9",
+      "border": "#1d3b53",
+      "border-strong": "#2d4f6e",
+      "accent": "#82aaff",
+      "accent-fg": "#011627",
+      "accent-muted": "#5f7e97",
+      "success": "#22da6e",
+      "warning": "#ffcb8b",
+      "danger": "#ef5350",
+      "info": "#7fdbca",
+      "code-keyword": "#c792ea",
+      "code-string": "#addb67",
+      "code-number": "#f78c6c"
+    }
+  },
+  {
+    "id": "synthwave-84",
+    "label": "Synthwave '84",
+    "appearance": "dark",
+    "moods": [
+      "vivid",
+      "high-contrast"
+    ],
+    "blurb": "Neon magenta and cyan on plum. For when you need volume.",
+    "tokens": {
+      "bg": "#262335",
+      "bg-elevated": "#34294f",
+      "bg-inset": "#1e1a2b",
+      "fg": "#f4f4f8",
+      "fg-muted": "#dcd8e8",
+      "fg-subtle": "#bcb6d0",
+      "border": "#40325c",
+      "border-strong": "#614d8a",
+      "accent": "#ff7edb",
+      "accent-fg": "#1e1a2b",
+      "accent-muted": "#b967ff",
+      "success": "#72f1b8",
+      "warning": "#fede5d",
+      "danger": "#fe4450",
+      "info": "#36f9f6",
+      "code-keyword": "#fe4450",
+      "code-string": "#ff8b39",
+      "code-number": "#f97e72"
+    }
+  },
+  {
+    "id": "medium-blue",
+    "label": "Medium Blue",
+    "appearance": "dark",
+    "moods": [
+      "calm",
+      "focus"
+    ],
+    "blurb": "Denim-mid blue surfaces with cool sky accents. Steady, not neon.",
+    "tokens": {
+      "bg": "#2c4a6e",
+      "bg-elevated": "#365a82",
+      "bg-inset": "#243d5c",
+      "fg": "#eef3f9",
+      "fg-muted": "#d0dceb",
+      "fg-subtle": "#c2d4e8",
+      "border": "#3e628c",
+      "border-strong": "#5078a4",
+      "accent": "#8ec5f5",
+      "accent-fg": "#1a2f4a",
+      "accent-muted": "#4d7eb0",
+      "success": "#86d4a0",
+      "warning": "#ffb86c",
+      "danger": "#f08090",
+      "info": "#7fd4e8",
+      "code-keyword": "#c4a8f0",
+      "code-string": "#86d4a0",
+      "code-number": "#ff9e64"
+    }
+  },
+  {
+    "id": "dull-red",
+    "label": "Dull Red",
+    "appearance": "dark",
+    "moods": [
+      "soft",
+      "focus"
+    ],
+    "blurb": "Muted wine surfaces and dusty rose accents. Quiet, not alarming.",
+    "tokens": {
+      "bg": "#3a2a2e",
+      "bg-elevated": "#4a363b",
+      "bg-inset": "#2e2226",
+      "fg": "#f2ecee",
+      "fg-muted": "#ddd0d4",
+      "fg-subtle": "#c4b6bb",
+      "border": "#5a444a",
+      "border-strong": "#6e555c",
+      "accent": "#c87880",
+      "accent-fg": "#2a181c",
+      "accent-muted": "#8a5058",
+      "success": "#7aaf82",
+      "warning": "#e09858",
+      "danger": "#d06870",
+      "info": "#8aa8b8",
+      "code-keyword": "#c898c0",
+      "code-string": "#7aaf82",
+      "code-number": "#e09858"
+    }
+  },
+  {
+    "id": "monokai-dark",
+    "label": "Monokai Dark",
+    "appearance": "dark",
+    "moods": [
+      "vivid",
+      "focus"
+    ],
+    "blurb": "Classic charcoal with pink, green, and amber. Warm comments allowed here.",
+    "tokens": {
+      "bg": "#272822",
+      "bg-elevated": "#3e3d32",
+      "bg-inset": "#1e1f1c",
+      "fg": "#f8f8f2",
+      "fg-muted": "#d0cdb8",
+      "fg-subtle": "#b0aa8c",
+      "border": "#49483e",
+      "border-strong": "#75715e",
+      "accent": "#a6e22e",
+      "accent-fg": "#272822",
+      "accent-muted": "#7aab1a",
+      "success": "#a6e22e",
+      "warning": "#fd971f",
+      "danger": "#f92672",
+      "info": "#66d9ef",
+      "code-keyword": "#f92672",
+      "code-string": "#e6db74",
+      "code-number": "#ae81ff"
+    }
+  },
+  {
+    "id": "github-light",
+    "label": "GitHub Light",
+    "appearance": "light",
+    "moods": [
+      "high-contrast",
+      "focus"
+    ],
+    "blurb": "Plain white and near-black. The default for bright rooms.",
+    "tokens": {
+      "bg": "#ffffff",
+      "bg-elevated": "#f6f8fa",
+      "bg-inset": "#eaeef2",
+      "fg": "#1f2328",
+      "fg-muted": "#4a535d",
+      "fg-subtle": "#5c666f",
+      "border": "#d1d9e0",
+      "border-strong": "#afb8c1",
+      "accent": "#0969da",
+      "accent-fg": "#ffffff",
+      "accent-muted": "#0550ae",
+      "success": "#1a7f37",
+      "warning": "#c2410c",
+      "danger": "#cf222e",
+      "info": "#0969da",
+      "code-keyword": "#cf222e",
+      "code-string": "#0a3069",
+      "code-number": "#0550ae"
+    }
+  },
+  {
+    "id": "catppuccin-latte",
+    "label": "Catppuccin Latte",
+    "appearance": "light",
+    "moods": [
+      "soft",
+      "calm"
+    ],
+    "blurb": "Warm off-white with muted indigo text. Soft but readable.",
+    "tokens": {
+      "bg": "#eff1f5",
+      "bg-elevated": "#ffffff",
+      "bg-inset": "#e6e9ef",
+      "fg": "#4c4f69",
+      "fg-muted": "#4a4d61",
+      "fg-subtle": "#575a6e",
+      "border": "#ccd0da",
+      "border-strong": "#bcc0cc",
+      "accent": "#1e66f5",
+      "accent-fg": "#ffffff",
+      "accent-muted": "#4c68cf",
+      "success": "#2f8f1f",
+      "warning": "#c2410c",
+      "danger": "#d20f39",
+      "info": "#0f7d84",
+      "code-keyword": "#8839ef",
+      "code-string": "#2f8f1f",
+      "code-number": "#d84e0b"
+    }
+  },
+  {
+    "id": "one-light",
+    "label": "One Light",
+    "appearance": "light",
+    "moods": [
+      "calm",
+      "focus"
+    ],
+    "blurb": "Atom light: neutral grey text, clear blue accent.",
+    "tokens": {
+      "bg": "#fafafa",
+      "bg-elevated": "#ffffff",
+      "bg-inset": "#f0f0f0",
+      "fg": "#383a42",
+      "fg-muted": "#4b4e59",
+      "fg-subtle": "#585c66",
+      "border": "#d4d4d4",
+      "border-strong": "#b8b8b8",
+      "accent": "#3f68d8",
+      "accent-fg": "#ffffff",
+      "accent-muted": "#2f52ad",
+      "success": "#3f8b3e",
+      "warning": "#c2410c",
+      "danger": "#ca4038",
+      "info": "#0173a3",
+      "code-keyword": "#a626a4",
+      "code-string": "#3f8b3e",
+      "code-number": "#b34700"
+    }
+  },
+  {
+    "id": "rose-pine-dawn",
+    "label": "Rosé Pine Dawn",
+    "appearance": "light",
+    "moods": [
+      "soft",
+      "calm"
+    ],
+    "blurb": "Pale rose paper with dusty violet text. The gentlest light.",
+    "tokens": {
+      "bg": "#faf4ed",
+      "bg-elevated": "#fffaf3",
+      "bg-inset": "#f2e9e1",
+      "fg": "#575279",
+      "fg-muted": "#5c5680",
+      "fg-subtle": "#66608c",
+      "border": "#dfdad9",
+      "border-strong": "#c9c2c0",
+      "accent": "#286983",
+      "accent-fg": "#faf4ed",
+      "accent-muted": "#1f5468",
+      "success": "#37704b",
+      "warning": "#b8500f",
+      "danger": "#a8354f",
+      "info": "#3a7d8c",
+      "code-keyword": "#7a5aa0",
+      "code-string": "#286983",
+      "code-number": "#a8354f"
+    }
+  },
+  {
+    "id": "tokyo-night-light",
+    "label": "Tokyo Night Light",
+    "appearance": "light",
+    "moods": [
+      "focus",
+      "calm"
+    ],
+    "blurb": "The daytime companion to Tokyo Night. Cool and crisp.",
+    "tokens": {
+      "bg": "#e9e9ed",
+      "bg-elevated": "#f7f7fb",
+      "bg-inset": "#dcdce3",
+      "fg": "#343b58",
+      "fg-muted": "#3f4661",
+      "fg-subtle": "#4a5171",
+      "border": "#c4c8da",
+      "border-strong": "#a8aecb",
+      "accent": "#2e5fc9",
+      "accent-fg": "#ffffff",
+      "accent-muted": "#2b4d9e",
+      "success": "#4a6b28",
+      "warning": "#b8500f",
+      "danger": "#c31d4e",
+      "info": "#0a5f7d",
+      "code-keyword": "#7a3fd0",
+      "code-string": "#4a6b28",
+      "code-number": "#b34700"
+    }
+  }
+]
